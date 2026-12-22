@@ -1,0 +1,391 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="studyplanner-part2" name="StudyPlanner - Part 2">
+    <mxGraphModel dx="1705" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#17365D;" value="STUDYPLANNER — TERM PROJECT GANTT CHART" vertex="1">
+          <mxGeometry height="45" width="1600" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="header0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#17365D;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;align=center;verticalAlign=middle;" value="ID" vertex="1">
+          <mxGeometry height="55" width="48" x="40" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="header1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#17365D;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;align=center;verticalAlign=middle;" value="TASK NAME" vertex="1">
+          <mxGeometry height="55" width="390" x="88" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="header2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#17365D;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;align=center;verticalAlign=middle;" value="DURATION" vertex="1">
+          <mxGeometry height="55" width="75" x="478" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="header3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#17365D;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;align=center;verticalAlign=middle;" value="ASSIGNED ROLE(S)" vertex="1">
+          <mxGeometry height="55" width="235" x="553" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#17365D;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;align=center;verticalAlign=middle;" value="PROJECT TIMELINE — WORKING DAYS" vertex="1">
+          <mxGeometry height="25" width="756" x="806" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="week0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="07 Dec 2026" vertex="1">
+          <mxGeometry height="30" width="36" x="806" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="14 Dec 2026" vertex="1">
+          <mxGeometry height="30" width="90" x="842" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="21 Dec 2026" vertex="1">
+          <mxGeometry height="30" width="90" x="932" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="28 Dec 2026" vertex="1">
+          <mxGeometry height="30" width="90" x="1022" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="04 Jan 2027" vertex="1">
+          <mxGeometry height="30" width="90" x="1112" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="11 Jan 2027" vertex="1">
+          <mxGeometry height="30" width="90" x="1202" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="18 Jan 2027" vertex="1">
+          <mxGeometry height="30" width="90" x="1292" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="25 Jan 2027" vertex="1">
+          <mxGeometry height="30" width="90" x="1382" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="week8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE6F1;strokeColor=#B7C9D6;fontColor=#17365D;fontStyle=1;fontSize=9;align=center;verticalAlign=middle;" value="01 Feb 2027" vertex="1">
+          <mxGeometry height="30" width="90" x="1472" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="task1_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="1" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="task1_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Define project scope and objectives" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="task1_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="3 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="task1_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Project Manager" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row1" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar1" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#2F75B5;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;3d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="50" x="808" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="task2_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="2" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="task2_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Gather functional and non-functional requirements" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="task2_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="3 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="task2_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Project Manager / Analyst" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row2" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar2" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#70AD47;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;3d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="50" x="862" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="task3_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="3" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="task3_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Design system architecture" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="task3_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="3 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="task3_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Lead Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row3" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar3" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#8064A2;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;3d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="50" x="862" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="task4_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="task4_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Design SQL Server database" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="task4_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="task4_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Backend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row4" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar4" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#00A6A6;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="916" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="task5_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="5" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="task5_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Create UI/UX wireframes and screen designs" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="task5_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="task5_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Frontend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row5" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar5" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#F4B183;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="916" y="389" as="geometry" />
+        </mxCell>
+        <mxCell id="task6_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="6" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="task6_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Set up Visual Studio 2022 and GitHub repository" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="task6_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="2 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="task6_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="DevOps / Support" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row6" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar6" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#5B9BD5;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;2d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="32" x="862" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="task7_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="7" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="task7_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Implement user accounts and authentication" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="task7_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="task7_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Backend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row7" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ED7D31;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="988" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="task8_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="8" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="task8_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Implement PDF, PowerPoint and Word document management" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="task8_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="6 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="task8_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Backend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row8" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar8" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;6d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="104" x="988" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="task9_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="9" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="task9_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Develop automatic study-prioritization module" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="task9_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="5 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="task9_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Lead Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row9" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar9" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#A5A5A5;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;5d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="86" x="988" y="569" as="geometry" />
+        </mxCell>
+        <mxCell id="task10_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="10" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="task10_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Develop dashboard and main Windows Forms interface" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="task10_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="6 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="task10_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Frontend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row10" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar10" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#70AD47;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;6d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="104" x="1060" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="task11_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="11" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="task11_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Implement study tasks, calendar and progress tracking" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="task11_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="5 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="task11_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Frontend + Backend" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row11" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar11" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#8064A2;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;5d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="86" x="1168" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="task12_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="12" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="task12_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Integrate application modules and workflows" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="task12_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="task12_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="Lead + Frontend Developer" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row12" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar12" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#00A6A6;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="1258" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="task13_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="13" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="task13_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Perform unit and integration testing" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="task13_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="5 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="task13_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="QA / Tester" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row13" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar13" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#5B9BD5;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;5d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="86" x="1330" y="749" as="geometry" />
+        </mxCell>
+        <mxCell id="task14_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="14" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="task14_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Conduct user acceptance testing and fix bugs" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="task14_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="task14_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="QA + Development" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row14" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar14" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#ED7D31;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="1420" y="794" as="geometry" />
+        </mxCell>
+        <mxCell id="task15_col0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="15" vertex="1">
+          <mxGeometry height="45" width="48" x="40" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="task15_col1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" value="Prepare final deployment, user guide and presentation" vertex="1">
+          <mxGeometry height="45" width="390" x="88" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="task15_col2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=center;verticalAlign=middle;spacingLeft=8;" value="4 days" vertex="1">
+          <mxGeometry height="45" width="75" x="478" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="task15_col3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5DEE7;fontColor=#243447;fontSize=10;align=left;verticalAlign=middle;spacingLeft=8;" value="DevOps + Project Manager" vertex="1">
+          <mxGeometry height="45" width="235" x="553" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline_row15" parent="1" style="rounded=0;fillColor=#F7FAFC;strokeColor=#D5DEE7;" value="" vertex="1">
+          <mxGeometry height="45" width="756" x="806" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="taskbar15" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=#31516B;fontColor=#FFFFFF;fontStyle=1;fontSize=10;align=center;verticalAlign=middle;" value="&lt;b&gt;4d&lt;/b&gt;" vertex="1">
+          <mxGeometry height="27" width="68" x="1492" y="839" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_1_2" edge="1" parent="1" source="taskbar1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_1_3" edge="1" parent="1" source="taskbar1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_2_4" edge="1" parent="1" source="taskbar2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_3_4" edge="1" parent="1" source="taskbar3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_2_5" edge="1" parent="1" source="taskbar2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_1_6" edge="1" parent="1" source="taskbar1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_4_7" edge="1" parent="1" source="taskbar4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_6_7" edge="1" parent="1" source="taskbar6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_4_8" edge="1" parent="1" source="taskbar4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_6_8" edge="1" parent="1" source="taskbar6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_2_9" edge="1" parent="1" source="taskbar2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_4_9" edge="1" parent="1" source="taskbar4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_5_10" edge="1" parent="1" source="taskbar5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_7_10" edge="1" parent="1" source="taskbar7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_9_11" edge="1" parent="1" source="taskbar9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_10_11" edge="1" parent="1" source="taskbar10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_8_12" edge="1" parent="1" source="taskbar8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_10_12" edge="1" parent="1" source="taskbar10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_11_12" edge="1" parent="1" source="taskbar11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_12_13" edge="1" parent="1" source="taskbar12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_13_14" edge="1" parent="1" source="taskbar13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dependency_14_15" edge="1" parent="1" source="taskbar14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3977A8;strokeWidth=1.5;endArrow=block;endFill=1;" target="taskbar15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
