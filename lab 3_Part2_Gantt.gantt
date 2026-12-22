@@ -1,0 +1,345 @@
+{
+  "data": [
+    {
+      "TaskID": 1,
+      "TaskName": "Define StudyPlanner Project Scope and Objectives",
+      "StartDate": "2026-12-10T08:00:00.000Z",
+      "EndDate": "2026-12-14T17:00:00.000Z",
+      "Duration": 3,
+      "Progress": 0,
+      "color": "31",
+      "Predecessor": "",
+      "resources": [
+        "PM"
+      ],
+      "info": "<p>Define the project goals, target students, scope, deliverables and success criteria.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 2,
+      "TaskName": "Gather Functional and Non-Functional Requirements",
+      "StartDate": "2026-12-15T08:00:00.000Z",
+      "EndDate": "2026-12-17T17:00:00.000Z",
+      "Duration": 3,
+      "Progress": 0,
+      "color": "61",
+      "Predecessor": "1FS",
+      "resources": [
+        "PM",
+        "BA"
+      ],
+      "info": "<p>Specify accounts, document uploads, automatic prioritization, study plans, reminders and progress tracking.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 3,
+      "TaskName": "Design System Architecture",
+      "StartDate": "2026-12-15T08:00:00.000Z",
+      "EndDate": "2026-12-17T17:00:00.000Z",
+      "Duration": 3,
+      "Progress": 0,
+      "color": "91",
+      "Predecessor": "1FS",
+      "resources": [
+        "LEAD"
+      ],
+      "info": "<p>Plan the C# Windows Forms structure, application modules and SQL Server connectivity.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 4,
+      "TaskName": "Design SQL Server Database",
+      "StartDate": "2026-12-18T08:00:00.000Z",
+      "EndDate": "2026-12-23T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "181",
+      "Predecessor": "2FS,3FS",
+      "resources": [
+        "BACKEND"
+      ],
+      "info": "<p>Design tables and relationships for users, courses, documents, chapters, tasks and study progress.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 5,
+      "TaskName": "Create UI/UX Wireframes and Screen Designs",
+      "StartDate": "2026-12-18T08:00:00.000Z",
+      "EndDate": "2026-12-23T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "211",
+      "Predecessor": "2FS",
+      "resources": [
+        "FRONTEND"
+      ],
+      "info": "<p>Design login, dashboard, document library, study planner, calendar and statistics screens.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 6,
+      "TaskName": "Set Up Visual Studio and GitHub Repository",
+      "StartDate": "2026-12-15T08:00:00.000Z",
+      "EndDate": "2026-12-16T17:00:00.000Z",
+      "Duration": 2,
+      "Progress": 0,
+      "color": "271",
+      "Predecessor": "1FS",
+      "resources": [
+        "DEVOPS"
+      ],
+      "info": "<p>Configure Visual Studio 2022, project structure, source control and team workflow.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 7,
+      "TaskName": "Implement User Accounts and Authentication",
+      "StartDate": "2026-12-24T08:00:00.000Z",
+      "EndDate": "2026-12-29T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "331",
+      "Predecessor": "4FS,6FS",
+      "resources": [
+        "BACKEND"
+      ],
+      "info": "<p>Develop registration/login and connect user profiles to the database.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 8,
+      "TaskName": "Implement PDF, PowerPoint and Word Document Management",
+      "StartDate": "2026-12-24T08:00:00.000Z",
+      "EndDate": "2026-12-31T17:00:00.000Z",
+      "Duration": 6,
+      "Progress": 0,
+      "color": "241",
+      "Predecessor": "4FS,6FS",
+      "resources": [
+        "BACKEND"
+      ],
+      "info": "<p>Implement document upload, storage, listing and management for supported study files.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 9,
+      "TaskName": "Develop Automatic Study Prioritization Module",
+      "StartDate": "2026-12-24T08:00:00.000Z",
+      "EndDate": "2026-12-30T17:00:00.000Z",
+      "Duration": 5,
+      "Progress": 0,
+      "color": "121",
+      "Predecessor": "2FS,4FS",
+      "resources": [
+        "LEAD"
+      ],
+      "info": "<p>Create the logic used to prioritize chapters and study materials for exam preparation.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 10,
+      "TaskName": "Develop Dashboard and Main Windows Forms Interface",
+      "StartDate": "2026-12-30T08:00:00.000Z",
+      "EndDate": "2027-01-06T17:00:00.000Z",
+      "Duration": 6,
+      "Progress": 0,
+      "color": "151",
+      "Predecessor": "5FS,7FS",
+      "resources": [
+        "FRONTEND"
+      ],
+      "info": "<p>Build the main dashboard and connect the user interface to application data.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 11,
+      "TaskName": "Implement Study Tasks, Calendar and Progress Tracking",
+      "StartDate": "2027-01-07T08:00:00.000Z",
+      "EndDate": "2027-01-13T17:00:00.000Z",
+      "Duration": 5,
+      "Progress": 0,
+      "color": "201",
+      "Predecessor": "9FS,10FS",
+      "resources": [
+        "FRONTEND",
+        "BACKEND"
+      ],
+      "info": "<p>Add study tasks, reminders, completion status and progress indicators.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 12,
+      "TaskName": "Integrate Application Modules and Workflows",
+      "StartDate": "2027-01-14T08:00:00.000Z",
+      "EndDate": "2027-01-19T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "101",
+      "Predecessor": "8FS,10FS,11FS",
+      "resources": [
+        "LEAD",
+        "FRONTEND"
+      ],
+      "info": "<p>Connect authentication, document management, prioritization, dashboard and study planning.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 13,
+      "TaskName": "Perform Unit and Integration Testing",
+      "StartDate": "2027-01-20T08:00:00.000Z",
+      "EndDate": "2027-01-26T17:00:00.000Z",
+      "Duration": 5,
+      "Progress": 0,
+      "color": "221",
+      "Predecessor": "12FS",
+      "resources": [
+        "QA"
+      ],
+      "info": "<p>Test modules and complete workflows; record and classify defects.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 14,
+      "TaskName": "Conduct User Acceptance Testing and Fix Bugs",
+      "StartDate": "2027-01-27T08:00:00.000Z",
+      "EndDate": "2027-02-01T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "281",
+      "Predecessor": "13FS",
+      "resources": [
+        "QA",
+        "BACKEND"
+      ],
+      "info": "<p>Validate the application against requirements and fix high-priority issues.</p>",
+      "DurationUnit": "day"
+    },
+    {
+      "TaskID": 15,
+      "TaskName": "Prepare Final Deployment, User Guide and Presentation",
+      "StartDate": "2027-02-02T08:00:00.000Z",
+      "EndDate": "2027-02-05T17:00:00.000Z",
+      "Duration": 4,
+      "Progress": 0,
+      "color": "321",
+      "Predecessor": "14FS",
+      "resources": [
+        "DEVOPS",
+        "PM"
+      ],
+      "info": "<p>Prepare the final application build, user/technical documentation and presentation.</p>",
+      "DurationUnit": "day"
+    }
+  ],
+  "resources": [
+    {
+      "resourceId": "PM",
+      "resourceName": "Project Manager"
+    },
+    {
+      "resourceId": "BA",
+      "resourceName": "Requirements Analyst"
+    },
+    {
+      "resourceId": "LEAD",
+      "resourceName": "Lead Developer"
+    },
+    {
+      "resourceId": "BACKEND",
+      "resourceName": "Backend Developer"
+    },
+    {
+      "resourceId": "FRONTEND",
+      "resourceName": "Frontend Developer"
+    },
+    {
+      "resourceId": "DEVOPS",
+      "resourceName": "DevOps / Support"
+    },
+    {
+      "resourceId": "QA",
+      "resourceName": "QA / Tester"
+    }
+  ],
+  "projectStartDate": "2026-12-10T08:00:00.000Z",
+  "projectEndDate": "2027-02-05T17:00:00.000Z",
+  "advanced": {
+    "columns": [
+      {
+        "name": "Task ID",
+        "width": "70",
+        "show": true
+      },
+      {
+        "name": "Task Name",
+        "width": "350",
+        "show": true
+      },
+      {
+        "name": "Start Date",
+        "width": "130",
+        "show": false
+      },
+      {
+        "name": "End Date",
+        "width": "130",
+        "show": false
+      },
+      {
+        "name": "Duration",
+        "width": "130",
+        "show": false
+      },
+      {
+        "name": "Progress %",
+        "width": "150",
+        "show": false
+      },
+      {
+        "name": "Dependency",
+        "width": "150",
+        "show": false
+      },
+      {
+        "name": "Resources",
+        "width": "200",
+        "show": false
+      },
+      {
+        "name": "Color",
+        "width": "100",
+        "show": false
+      },
+      {
+        "name": "Notes",
+        "width": "200",
+        "show": false
+      }
+    ],
+    "zoomLevel": 0,
+    "timezone": "Asia/Famagusta",
+    "timezoneOffset": -120,
+    "dependencyConflict": "Add Offset to Dependency",
+    "dateFormat": "yyyy-MM-dd",
+    "timeFormat": "HH:mm",
+    "firstDayOfWeek": 0,
+    "workWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "workTime": [
+      {
+        "from": 8,
+        "to": 12
+      },
+      {
+        "from": 13,
+        "to": 17
+      }
+    ],
+    "holidays": []
+  }
+}
